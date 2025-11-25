@@ -1,0 +1,643 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="CNN.HD.us2" tvg-name="US (CX) CNN" tvg-logo="https://logo.m3uassets.com/cnn.png" group-title="1-News",US (CX) CNN
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/119955
+#EXTINF:-1 tvg-id="CNN.HD.us2" tvg-name="US CNN (A)" tvg-logo="https://logo.m3uassets.com/cnn.png" group-title="1-News",US CNN (A)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/19955
+#EXTINF:-1 tvg-id="CNN.HD.us2" tvg-name="US CNN (D)" tvg-logo="https://logo.m3uassets.com/cnn.png" group-title="1-News",US CNN (D)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/144790
+#EXTINF:-1 tvg-id="CNN.HD.us2" tvg-name="US CNN (H)" tvg-logo="https://logo.m3uassets.com/cnn.png" group-title="1-News",US CNN (H)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/23047
+#EXTINF:-1 tvg-id="CNN.HD.us2" tvg-name="US CNN (S)" tvg-logo="https://logo.m3uassets.com/cnn.png" group-title="1-News",US CNN (S)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/30831
+#EXTINF:-1 tvg-id="CNN.HD.us2" tvg-name="US CNN (X)" tvg-logo="https://logo.m3uassets.com/cnn.png" group-title="1-News",US CNN (X)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/72536
+#EXTINF:-1 tvg-id="" tvg-name="US FOX 29 (WTXF) News Philadelphia (A)" tvg-logo="https://logo.m3uassets.com/fox29.png" group-title="1-News",US FOX 29 (WTXF) News Philadelphia (A)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/131518
+#EXTINF:-1 tvg-id="" tvg-name="US Newsmax (F)" tvg-logo="https://logo.m3uassets.com/newsmax.png" group-title="1-News",US Newsmax (F)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/77278
+#EXTINF:-1 tvg-id="" tvg-name="US TVB News (S)" tvg-logo="https://logo.m3uassets.com/tvbnews.png" group-title="1-News",US TVB News (S)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/67944
+#EXTINF:-1 tvg-id="CNN.HD.us2" tvg-name="US: CNN" tvg-logo="https://logo.m3uassets.com/cnn.png" group-title="1-News",US: CNN
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/200163533
+#EXTINF:-1 tvg-id="CNN.HD.us2" tvg-name="US: CNN International" tvg-logo="https://logo.m3uassets.com/cnninternational.png" group-title="1-News",US: CNN International
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/500000753
+#EXTINF:-1 tvg-id="CNN.HD.us2" tvg-name="US: CNN USA" tvg-logo="https://logo.m3uassets.com/cnn.png" group-title="1-News",US: CNN USA
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/500000480
+#EXTINF:-1 tvg-id="" tvg-name="US: Fox Philadelphia Pennsylvania WTXF TV" tvg-logo="" group-title="1-News",US: Fox Philadelphia Pennsylvania WTXF TV
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/500041036
+#EXTINF:-1 tvg-id="CNN.HD.us2" tvg-name="USA  CNN" tvg-logo="https://logo.m3uassets.com/cnn.png" group-title="1-News",USA  CNN
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/600001436
+#EXTINF:-1 tvg-id="CNN.HD.us2" tvg-name="USA: CNNi HD East" tvg-logo="https://logo.m3uassets.com/cnni.png" group-title="1-News",USA: CNNi HD East
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/600006103
+#EXTINF:-1 tvg-id="" tvg-name="Carib (AMP) CTV" tvg-logo="https://logo.m3uassets.com/tvcarib.png" group-title="10-US Entertainment",Carib (AMP) CTV
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/135021
+#EXTINF:-1 tvg-id="" tvg-name="Carib (AMP) PBS" tvg-logo="" group-title="10-US Entertainment",Carib (AMP) PBS
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/135024
+#EXTINF:-1 tvg-id="" tvg-name="Carib (AMP) Rush Sports" tvg-logo="https://logo.m3uassets.com/rushcar.png" group-title="10-US Entertainment",Carib (AMP) Rush Sports
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/135104
+#EXTINF:-1 tvg-id="" tvg-name="Carib (AMP) Rush Sports 2" tvg-logo="https://logo.m3uassets.com/rush2car.png" group-title="10-US Entertainment",Carib (AMP) Rush Sports 2
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/135119
+#EXTINF:-1 tvg-id="" tvg-name="Carib (AMP) Rush Sports Prime" tvg-logo="" group-title="10-US Entertainment",Carib (AMP) Rush Sports Prime
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/135120
+#EXTINF:-1 tvg-id="VH1.HD.us2" tvg-name="Carib (AMP) VH1" tvg-logo="" group-title="10-US Entertainment",Carib (AMP) VH1
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/134974
+#EXTINF:-1 tvg-id="" tvg-name="Carib (AMP) Warner Brothers" tvg-logo="https://logo.m3uassets.com/warnerbrothers70s.png" group-title="10-US Entertainment",Carib (AMP) Warner Brothers
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/135039
+#EXTINF:-1 tvg-id="" tvg-name="US (CX) Crime & Investigation Network" tvg-logo="https://logo.m3uassets.com/crimeinvestigationnetwork.png" group-title="10-US Entertainment",US (CX) Crime & Investigation Network
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/119961
+#EXTINF:-1 tvg-id="Discovery.Channel.HD.us2" tvg-name="US (CX) Discovery Channel (West)" tvg-logo="" group-title="10-US Entertainment",US (CX) Discovery Channel (West)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/120148
+#EXTINF:-1 tvg-id="" tvg-name="US (CX) Filipino Channel" tvg-logo="https://logo.m3uassets.com/filipinochannel.png" group-title="10-US Entertainment",US (CX) Filipino Channel
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/119968
+#EXTINF:-1 tvg-id="" tvg-name="US (CX) Game Show Network (GSN) (East)" tvg-logo="" group-title="10-US Entertainment",US (CX) Game Show Network (GSN) (East)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/119976
+#EXTINF:-1 tvg-id="" tvg-name="US (CX) GMA Pinoy TV" tvg-logo="https://logo.m3uassets.com/gmapinoytv.png" group-title="10-US Entertainment",US (CX) GMA Pinoy TV
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/119978
+#EXTINF:-1 tvg-id="Hallmark.Channel.HD.us2" tvg-name="US (CX) Hallmark Channel (East)" tvg-logo="" group-title="10-US Entertainment",US (CX) Hallmark Channel (East)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/119979
+#EXTINF:-1 tvg-id="Hallmark.Channel.HD.us2" tvg-name="US (CX) Hallmark Channel (West)" tvg-logo="" group-title="10-US Entertainment",US (CX) Hallmark Channel (West)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/119980
+#EXTINF:-1 tvg-id="Discovery.Channel.HD.us2" tvg-name="US (CX) Investigation Discovery (East)" tvg-logo="" group-title="10-US Entertainment",US (CX) Investigation Discovery (East)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/119990
+#EXTINF:-1 tvg-id="Discovery.Channel.HD.us2" tvg-name="US (CX) Investigation Discovery (West)" tvg-logo="" group-title="10-US Entertainment",US (CX) Investigation Discovery (West)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/119991
+#EXTINF:-1 tvg-id="LMN.HD.us2" tvg-name="US (CX) Lifetime Movie Network (LMN)" tvg-logo="" group-title="10-US Entertainment",US (CX) Lifetime Movie Network (LMN)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/119993
+#EXTINF:-1 tvg-id="Oxygen.True.Crime.HD.us2" tvg-name="US (CX) Oxygen True Crime (East)" tvg-logo="" group-title="10-US Entertainment",US (CX) Oxygen True Crime (East)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/120071
+#EXTINF:-1 tvg-id="Oxygen.True.Crime.HD.us2" tvg-name="US (CX) Oxygen True Crime (West)" tvg-logo="" group-title="10-US Entertainment",US (CX) Oxygen True Crime (West)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/120072
+#EXTINF:-1 tvg-id="" tvg-name="US (CX) TUDN" tvg-logo="https://logo.m3uassets.com/tudn.png" group-title="10-US Entertainment",US (CX) TUDN
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/120176
+#EXTINF:-1 tvg-id="ABC.National.Feed.us2" tvg-name="US (F2) ABC (WABC   New York, NY)" tvg-logo="" group-title="10-US Entertainment",US (F2) ABC (WABC   New York, NY)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/130574
+#EXTINF:-1 tvg-id="Hallmark.Channel.HD.us2" tvg-name="US (FD) Hallmark Channel" tvg-logo="https://logo.m3uassets.com/hallmarkchannel.png" group-title="10-US Entertainment",US (FD) Hallmark Channel
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/88592
+#EXTINF:-1 tvg-id="Lifetime.HD.us2" tvg-name="US (FD) Lifetime" tvg-logo="https://logo.m3uassets.com/lifetime.png" group-title="10-US Entertainment",US (FD) Lifetime
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/88599
+#EXTINF:-1 tvg-id="LMN.HD.us2" tvg-name="US (FD) Lifetime Movie Network (LMN)" tvg-logo="" group-title="10-US Entertainment",US (FD) Lifetime Movie Network (LMN)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/88600
+#EXTINF:-1 tvg-id="A.and.E.HD.East.us2" tvg-name="US A&E (A)" tvg-logo="https://logo.m3uassets.com/ae.png" group-title="10-US Entertainment",US A&E (A)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/15467
+#EXTINF:-1 tvg-id="A.and.E.HD.East.us2" tvg-name="US A&E (F)" tvg-logo="https://logo.m3uassets.com/ae.png" group-title="10-US Entertainment",US A&E (F)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/5823
+#EXTINF:-1 tvg-id="" tvg-name="US Adult Swim (West) (D)" tvg-logo="https://logo.m3uassets.com/adultswim.png" group-title="10-US Entertainment",US Adult Swim (West) (D)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/77939
+#EXTINF:-1 tvg-id="AMC.HD.us2" tvg-name="US AMC (East) (A)" tvg-logo="https://logo.m3uassets.com/amc.png" group-title="10-US Entertainment",US AMC (East) (A)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/27193
+#EXTINF:-1 tvg-id="AMC.HD.us2" tvg-name="US AMC (East) (S)" tvg-logo="https://logo.m3uassets.com/amc.png" group-title="10-US Entertainment",US AMC (East) (S)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/30878
+#EXTINF:-1 tvg-id="" tvg-name="US BBC America (A)" tvg-logo="https://logo.m3uassets.com/bbcamerica.png" group-title="10-US Entertainment",US BBC America (A)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/36205
+#EXTINF:-1 tvg-id="" tvg-name="US Bloomberg TV (D)" tvg-logo="https://logo.m3uassets.com/bloombergtv.png" group-title="10-US Entertainment",US Bloomberg TV (D)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/44123
+#EXTINF:-1 tvg-id="Bravo.HD.us2" tvg-name="US Bravo (East) (A)" tvg-logo="https://logo.m3uassets.com/bravo.png" group-title="10-US Entertainment",US Bravo (East) (A)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/18798
+#EXTINF:-1 tvg-id="Bravo.HD.us2" tvg-name="US Bravo (East) (H)" tvg-logo="https://logo.m3uassets.com/bravo.png" group-title="10-US Entertainment",US Bravo (East) (H)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/22725
+#EXTINF:-1 tvg-id="" tvg-name="US CINEVAULT Westerns (S)" tvg-logo="https://logo.m3uassets.com/cinevaultwesterns.png" group-title="10-US Entertainment",US CINEVAULT Westerns (S)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/112700
+#EXTINF:-1 tvg-id="Comedy.Central.HD.us2" tvg-name="US Comedy Central (East) (A)" tvg-logo="https://logo.m3uassets.com/comedycentral.png" group-title="10-US Entertainment",US Comedy Central (East) (A)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/18801
+#EXTINF:-1 tvg-id="" tvg-name="US Comet (F)" tvg-logo="https://logo.m3uassets.com/comet.png" group-title="10-US Entertainment",US Comet (F)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/77272
+#EXTINF:-1 tvg-id="" tvg-name="US CW 10 (WIS) Columbia (H)" tvg-logo="https://logo.m3uassets.com/w10.png" group-title="10-US Entertainment",US CW 10 (WIS) Columbia (H)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/113412
+#EXTINF:-1 tvg-id="" tvg-name="US Dateline 24/7 (PC)" tvg-logo="https://logo.m3uassets.com/dateline247.png" group-title="10-US Entertainment",US Dateline 24/7 (PC)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/64887
+#EXTINF:-1 tvg-id="Discovery.Channel.HD.us2" tvg-name="US Discovery (East) (F)" tvg-logo="https://logo.m3uassets.com/discovery.png" group-title="10-US Entertainment",US Discovery (East) (F)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/21054
+#EXTINF:-1 tvg-id="Discovery.Channel.HD.us2" tvg-name="US Discovery Channel (A)" tvg-logo="https://logo.m3uassets.com/discoverychannel.png" group-title="10-US Entertainment",US Discovery Channel (A)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/83563
+#EXTINF:-1 tvg-id="" tvg-name="US Discovery Science (A)" tvg-logo="https://logo.m3uassets.com/discoveryscience.png" group-title="10-US Entertainment",US Discovery Science (A)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/83562
+#EXTINF:-1 tvg-id="" tvg-name="US DOG TV (S)" tvg-logo="https://logo.m3uassets.com/dogtv.png" group-title="10-US Entertainment",US DOG TV (S)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/14296
+#EXTINF:-1 tvg-id="E!.Entertainment.Television.HD.us2" tvg-name="US E! (East) (H)" tvg-logo="https://logo.m3uassets.com/e.png" group-title="10-US Entertainment",US E! (East) (H)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/22739
+#EXTINF:-1 tvg-id="" tvg-name="US FilmRise Mysteries (S)" tvg-logo="https://logo.m3uassets.com/filmrisemysteries.png" group-title="10-US Entertainment",US FilmRise Mysteries (S)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/135206
+#EXTINF:-1 tvg-id="Freeform.us" tvg-name="US Freeform (East) (H)" tvg-logo="https://logo.m3uassets.com/freeform.png" group-title="10-US Entertainment",US Freeform (East) (H)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/22741
+#EXTINF:-1 tvg-id="FX.HD.us2" tvg-name="US FX (East) (H)" tvg-logo="https://logo.m3uassets.com/fx.png" group-title="10-US Entertainment",US FX (East) (H)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/22752
+#EXTINF:-1 tvg-id="FX.HD.us2" tvg-name="US FX (West) (H)" tvg-logo="https://logo.m3uassets.com/fx.png" group-title="10-US Entertainment",US FX (West) (H)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/107474
+#EXTINF:-1 tvg-id="FXX.HD.us2" tvg-name="US FXX (East) (S)" tvg-logo="https://logo.m3uassets.com/fxx.png" group-title="10-US Entertainment",US FXX (East) (S)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/30889
+#EXTINF:-1 tvg-id="FYI.us" tvg-name="US fyi (F)" tvg-logo="https://logo.m3uassets.com/fyi.png" group-title="10-US Entertainment",US fyi (F)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/5827
+#EXTINF:-1 tvg-id="" tvg-name="US GEO TV (S)" tvg-logo="https://logo.m3uassets.com/geotv.png" group-title="10-US Entertainment",US GEO TV (S)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/121030
+#EXTINF:-1 tvg-id="" tvg-name="US GRIT (A)" tvg-logo="https://logo.m3uassets.com/grit.png" group-title="10-US Entertainment",US GRIT (A)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/93200
+#EXTINF:-1 tvg-id="" tvg-name="US GSN HD (A)" tvg-logo="https://logo.m3uassets.com/gsn.png" group-title="10-US Entertainment",US GSN HD (A)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/83569
+#EXTINF:-1 tvg-id="Hallmark.Channel.HD.us2" tvg-name="US Hallmark Channel (A)" tvg-logo="https://logo.m3uassets.com/hallmarkchannel.png" group-title="10-US Entertainment",US Hallmark Channel (A)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/25569
+#EXTINF:-1 tvg-id="Hallmark.Channel.HD.us2" tvg-name="US Hallmark Channel (S)" tvg-logo="https://logo.m3uassets.com/hallmarkchannel.png" group-title="10-US Entertainment",US Hallmark Channel (S)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/30904
+#EXTINF:-1 tvg-id="HallmarkDrama.us" tvg-name="US Hallmark Family (A)" tvg-logo="https://logo.m3uassets.com/hallmarkfamily.png" group-title="10-US Entertainment",US Hallmark Family (A)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/25570
+#EXTINF:-1 tvg-id="Hallmark.Mystery.HD.us2" tvg-name="US Hallmark Movies & Mysteries (A)" tvg-logo="https://logo.m3uassets.com/hallmarkmoviesmysteries.png" group-title="10-US Entertainment",US Hallmark Movies & Mysteries (A)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/25571
+#EXTINF:-1 tvg-id="Hallmark.Mystery.HD.us2" tvg-name="US Hallmark Movies & Mysteries (S)" tvg-logo="https://logo.m3uassets.com/hallmarkmoviesmysteries.png" group-title="10-US Entertainment",US Hallmark Movies & Mysteries (S)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/30906
+#EXTINF:-1 tvg-id="HBO.Comedy.HD.us2" tvg-name="US HBO Comedy East (A)" tvg-logo="https://logo.m3uassets.com/hbocomedy.png" group-title="10-US Entertainment",US HBO Comedy East (A)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/103339
+#EXTINF:-1 tvg-id="HBO.Zone.HD.us2" tvg-name="US HBO Zone (East) (A)" tvg-logo="https://logo.m3uassets.com/hbozone.png" group-title="10-US Entertainment",US HBO Zone (East) (A)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/103340
+#EXTINF:-1 tvg-id="Home.and.Garden.Television.HD.us2" tvg-name="US HGTV (East) (F)" tvg-logo="https://logo.m3uassets.com/hgtv.png" group-title="10-US Entertainment",US HGTV (East) (F)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/77275
+#EXTINF:-1 tvg-id="Home.and.Garden.Television.HD.us2" tvg-name="US HGTV (East) (H)" tvg-logo="https://logo.m3uassets.com/hgtv.png" group-title="10-US Entertainment",US HGTV (East) (H)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/22743
+#EXTINF:-1 tvg-id="Home.and.Garden.Television.HD.us2" tvg-name="US HGTV (East) (S)" tvg-logo="https://logo.m3uassets.com/hgtv.png" group-title="10-US Entertainment",US HGTV (East) (S)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/30922
+#EXTINF:-1 tvg-id="History.HD.us2" tvg-name="US HISTORY (A)" tvg-logo="https://logo.m3uassets.com/history.png" group-title="10-US Entertainment",US HISTORY (A)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/83564
+#EXTINF:-1 tvg-id="IFC.HD.us2" tvg-name="US IFC (A)" tvg-logo="https://logo.m3uassets.com/ifc.png" group-title="10-US Entertainment",US IFC (A)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/36209
+#EXTINF:-1 tvg-id="IFC.HD.us2" tvg-name="US IFC (S)" tvg-logo="https://logo.m3uassets.com/ifc.png" group-title="10-US Entertainment",US IFC (S)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/30880
+#EXTINF:-1 tvg-id="" tvg-name="US INSP (S)" tvg-logo="https://logo.m3uassets.com/insp.png" group-title="10-US Entertainment",US INSP (S)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/83975
+#EXTINF:-1 tvg-id="" tvg-name="US KTLA 5 Los Angeles (A)" tvg-logo="https://logo.m3uassets.com/ktlacw5losangeles.png" group-title="10-US Entertainment",US KTLA 5 Los Angeles (A)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/131503
+#EXTINF:-1 tvg-id="" tvg-name="US KTLA 5 Los Angeles (H)" tvg-logo="https://logo.m3uassets.com/ktlacw5losangeles.png" group-title="10-US Entertainment",US KTLA 5 Los Angeles (H)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/32653
+#EXTINF:-1 tvg-id="Lifetime.HD.us2" tvg-name="US Lifetime (A)" tvg-logo="https://logo.m3uassets.com/lifetime.png" group-title="10-US Entertainment",US Lifetime (A)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/36211
+#EXTINF:-1 tvg-id="Lifetime.HD.us2" tvg-name="US Lifetime (F)" tvg-logo="https://logo.m3uassets.com/lifetime.png" group-title="10-US Entertainment",US Lifetime (F)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/5921
+#EXTINF:-1 tvg-id="LMN.HD.us2" tvg-name="US Lifetime Movie Network (LMN) (A)" tvg-logo="https://logo.m3uassets.com/lifetimemovienetwork.png" group-title="10-US Entertainment",US Lifetime Movie Network (LMN) (A)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/36212
+#EXTINF:-1 tvg-id="" tvg-name="US MeTV (A)" tvg-logo="https://logo.m3uassets.com/metv.png" group-title="10-US Entertainment",US MeTV (A)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/125430
+#EXTINF:-1 tvg-id="" tvg-name="US MLB Network (F)" tvg-logo="https://logo.m3uassets.com/mlbnetwork.png" group-title="10-US Entertainment",US MLB Network (F)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/77264
+#EXTINF:-1 tvg-id="" tvg-name="US MotorTrend FAST TV (S)" tvg-logo="https://logo.m3uassets.com/motortrend.png" group-title="10-US Entertainment",US MotorTrend FAST TV (S)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/124184
+#EXTINF:-1 tvg-id="MTV.-.Music.Television.HD.us2" tvg-name="US MTV (East) (H)" tvg-logo="https://logo.m3uassets.com/mtv.png" group-title="10-US Entertainment",US MTV (East) (H)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/67741
+#EXTINF:-1 tvg-id="Oxygen.True.Crime.HD.us2" tvg-name="US Oxygen (A)" tvg-logo="https://logo.m3uassets.com/oxygen.png" group-title="10-US Entertainment",US Oxygen (A)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/36214
+#EXTINF:-1 tvg-id="Oxygen.True.Crime.HD.us2" tvg-name="US Oxygen (East) (H)" tvg-logo="https://logo.m3uassets.com/oxygen.png" group-title="10-US Entertainment",US Oxygen (East) (H)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/22745
+#EXTINF:-1 tvg-id="Paramount.Network.HD.us2" tvg-name="US Paramount Network (East) (H)" tvg-logo="https://logo.m3uassets.com/paramountnetwork.png" group-title="10-US Entertainment",US Paramount Network (East) (H)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/67735
+#EXTINF:-1 tvg-id="Paramount.Network.HD.us2" tvg-name="US Paramount Network (S)" tvg-logo="https://logo.m3uassets.com/paramountnetwork.png" group-title="10-US Entertainment",US Paramount Network (S)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/30891
+#EXTINF:-1 tvg-id="ReelzChannel.us" tvg-name="US REELZ (A)" tvg-logo="https://logo.m3uassets.com/reelz.png" group-title="10-US Entertainment",US REELZ (A)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/18379
+#EXTINF:-1 tvg-id="" tvg-name="US Star Trek (PM)" tvg-logo="https://logo.m3uassets.com/startrek.png" group-title="10-US Entertainment",US Star Trek (PM)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/83692
+#EXTINF:-1 tvg-id="" tvg-name="US Start TV (H)" tvg-logo="https://logo.m3uassets.com/starttv.png" group-title="10-US Entertainment",US Start TV (H)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/107498
+#EXTINF:-1 tvg-id="Starz.HD.us2" tvg-name="US STARZ in Black (A)" tvg-logo="https://logo.m3uassets.com/starzblack.png" group-title="10-US Entertainment",US STARZ in Black (A)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/103343
+#EXTINF:-1 tvg-id="" tvg-name="US Survivor (PM)" tvg-logo="https://logo.m3uassets.com/survivor.png" group-title="10-US Entertainment",US Survivor (PM)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/83697
+#EXTINF:-1 tvg-id="Syfy.HD.us2" tvg-name="US Syfy (A)" tvg-logo="https://logo.m3uassets.com/syfy.png" group-title="10-US Entertainment",US Syfy (A)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/36220
+#EXTINF:-1 tvg-id="audiencetv.us" tvg-name="US The Weather Channel (A)" tvg-logo="https://logo.m3uassets.com/theweatherchannel.png" group-title="10-US Entertainment",US The Weather Channel (A)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/13509
+#EXTINF:-1 tvg-id="TLC.HD.us2" tvg-name="US TLC (East) (H)" tvg-logo="https://logo.m3uassets.com/tlc.png" group-title="10-US Entertainment",US TLC (East) (H)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/22733
+#EXTINF:-1 tvg-id="" tvg-name="US TVLand (A)" tvg-logo="https://logo.m3uassets.com/tvland.png" group-title="10-US Entertainment",US TVLand (A)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/36224
+#EXTINF:-1 tvg-id="tvone.us" tvg-name="US TVOne (A)" tvg-logo="https://logo.m3uassets.com/tvone.png" group-title="10-US Entertainment",US TVOne (A)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/13507
+#EXTINF:-1 tvg-id="USA.Network.HD.us2" tvg-name="US USA Network (East) (F)" tvg-logo="https://logo.m3uassets.com/network.png" group-title="10-US Entertainment",US USA Network (East) (F)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/5922
+#EXTINF:-1 tvg-id="USA.Network.HD.us2" tvg-name="US USA Network (East) (H)" tvg-logo="https://logo.m3uassets.com/network.png" group-title="10-US Entertainment",US USA Network (East) (H)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/22727
+#EXTINF:-1 tvg-id="USA.Network.HD.us2" tvg-name="US USA Network (West) (H)" tvg-logo="https://logo.m3uassets.com/network.png" group-title="10-US Entertainment",US USA Network (West) (H)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/22728
+#EXTINF:-1 tvg-id="USA.Network.HD.us2" tvg-name="US USA Network East (A)" tvg-logo="https://logo.m3uassets.com/network.png" group-title="10-US Entertainment",US USA Network East (A)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/18807
+#EXTINF:-1 tvg-id="VH1.HD.us2" tvg-name="US VH1 (East) (H)" tvg-logo="https://logo.m3uassets.com/vh1.png" group-title="10-US Entertainment",US VH1 (East) (H)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/67738
+#EXTINF:-1 tvg-id="WE.tv.HD.us2" tvg-name="US WEtv (A)" tvg-logo="https://logo.m3uassets.com/wetv.png" group-title="10-US Entertainment",US WEtv (A)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/36226
+#EXTINF:-1 tvg-id="WE.tv.HD.us2" tvg-name="US WEtv (S)" tvg-logo="https://logo.m3uassets.com/wetv.png" group-title="10-US Entertainment",US WEtv (S)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/30884
+#EXTINF:-1 tvg-id="USA.Network.HD.us2" tvg-name="US: USA Network" tvg-logo="https://logo.m3uassets.com/network.png" group-title="10-US Entertainment",US: USA Network
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/200163506
+#EXTINF:-1 tvg-id="Home.and.Garden.Television.HD.us2" tvg-name="USA  HGTV FHD" tvg-logo="https://logo.m3uassets.com/hgtv.png" group-title="10-US Entertainment",USA  HGTV FHD
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/600001297
+#EXTINF:-1 tvg-id="History.HD.us2" tvg-name="USA  HISTORY CHANNEL FHD" tvg-logo="https://logo.m3uassets.com/historychannel.png" group-title="10-US Entertainment",USA  HISTORY CHANNEL FHD
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/600001293
+#EXTINF:-1 tvg-id="Investigation.Discovery.HD.us2" tvg-name="USA  INVESTIGATION DISCOVERY FHD" tvg-logo="https://logo.m3uassets.com/investigationdiscovery.png" group-title="10-US Entertainment",USA  INVESTIGATION DISCOVERY FHD
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/600001287
+#EXTINF:-1 tvg-id="" tvg-name="USA FHD: Court TV" tvg-logo="https://logo.m3uassets.com/courttv.png" group-title="10-US Entertainment",USA FHD: Court TV
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/600004139
+#EXTINF:-1 tvg-id="" tvg-name="NFL  | 01  " tvg-logo="" group-title="2-NFL",NFL  | 01
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/600002944
+#EXTINF:-1 tvg-id="" tvg-name="NFL  | 02  " tvg-logo="https://logo.m3uassets.com/nfl02.png" group-title="2-NFL",NFL  | 02
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/600002943
+#EXTINF:-1 tvg-id="" tvg-name="NFL Teams: FOX Eagles (WTXF) Philadelphia PA" tvg-logo="" group-title="2-NFL",NFL Teams: FOX Eagles (WTXF) Philadelphia PA
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/600002847
+#EXTINF:-1 tvg-id="NFL.Network.HD.us2" tvg-name="US NFL Network (H)" tvg-logo="https://logo.m3uassets.com/nflnetwork.png" group-title="2-NFL",US NFL Network (H)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/113419
+#EXTINF:-1 tvg-id="NFL.Network.HD.us2" tvg-name="US NFL Network (S)" tvg-logo="https://logo.m3uassets.com/nflnetwork.png" group-title="2-NFL",US NFL Network (S)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/30932
+#EXTINF:-1 tvg-id="" tvg-name="US NFL Philadelphia Eagles (HD)" tvg-logo="" group-title="2-NFL",US NFL Philadelphia Eagles (HD)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/55204
+#EXTINF:-1 tvg-id="" tvg-name="US NFL RedZone (A)" tvg-logo="https://logo.m3uassets.com/nflredzone.png" group-title="2-NFL",US NFL RedZone (A)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/125407
+#EXTINF:-1 tvg-id="" tvg-name="US NFL RedZone (H)" tvg-logo="https://logo.m3uassets.com/nflredzone.png" group-title="2-NFL",US NFL RedZone (H)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/107488
+#EXTINF:-1 tvg-id="" tvg-name="US NFL RedZone (S)" tvg-logo="https://logo.m3uassets.com/nflredzone.png" group-title="2-NFL",US NFL RedZone (S)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/30933
+#EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-name="CAR: ESPN" tvg-logo="" group-title="3-ESPN",CAR: ESPN
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/200170407
+#EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-name="CAR: ESPN Caribbean" tvg-logo="https://logo.m3uassets.com/espncaribbean.png" group-title="3-ESPN",CAR: ESPN Caribbean
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/500196670
+#EXTINF:-1 tvg-id="ESPN2.HD.us2" tvg-name="CAR: ESPN2" tvg-logo="https://logo.m3uassets.com/espn2.png" group-title="3-ESPN",CAR: ESPN2
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/200170409
+#EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-name="Carib (AMP) ESPN" tvg-logo="https://logo.m3uassets.com/espncaribbean.png" group-title="3-ESPN",Carib (AMP) ESPN
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/135057
+#EXTINF:-1 tvg-id="ESPN2.HD.us2" tvg-name="Carib (AMP) ESPN 2" tvg-logo="https://logo.m3uassets.com/espn2caribbean.png" group-title="3-ESPN",Carib (AMP) ESPN 2
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/135056
+#EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-name="US ESPN 1 (A)" tvg-logo="https://logo.m3uassets.com/espn1.png" group-title="3-ESPN",US ESPN 1 (A)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/5936
+#EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-name="US ESPN 1 (H)" tvg-logo="https://logo.m3uassets.com/espn1.png" group-title="3-ESPN",US ESPN 1 (H)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/23006
+#EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-name="US ESPN 1 (HD) (S)" tvg-logo="https://logo.m3uassets.com/espn1.png" group-title="3-ESPN",US ESPN 1 (HD) (S)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/14285
+#EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-name="US ESPN 1 (SD) (S)" tvg-logo="https://logo.m3uassets.com/espn1.png" group-title="3-ESPN",US ESPN 1 (SD) (S)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/58604
+#EXTINF:-1 tvg-id="ESPN2.HD.us2" tvg-name="US ESPN 2 (A)" tvg-logo="https://logo.m3uassets.com/espn2.png" group-title="3-ESPN",US ESPN 2 (A)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/5934
+#EXTINF:-1 tvg-id="ESPN2.HD.us2" tvg-name="US ESPN 2 (H)" tvg-logo="https://logo.m3uassets.com/espn2.png" group-title="3-ESPN",US ESPN 2 (H)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/23007
+#EXTINF:-1 tvg-id="ESPN2.HD.us2" tvg-name="US ESPN 2 (HD) (S)" tvg-logo="https://logo.m3uassets.com/espn2.png" group-title="3-ESPN",US ESPN 2 (HD) (S)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/14286
+#EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-name="US ESPN ACC Network (H)" tvg-logo="https://logo.m3uassets.com/espnaccnetwork.png" group-title="3-ESPN",US ESPN ACC Network (H)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/23010
+#EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-name="US: ESPN" tvg-logo="https://logo.m3uassets.com/espn.png" group-title="3-ESPN",US: ESPN
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/500000747
+#EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-name="US: ESPN" tvg-logo="https://logo.m3uassets.com/espn.png" group-title="3-ESPN",US: ESPN
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/500000747
+#EXTINF:-1 tvg-id="ESPN2.HD.us2" tvg-name="US: ESPN 2" tvg-logo="https://logo.m3uassets.com/espn2.png" group-title="3-ESPN",US: ESPN 2
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/500041918
+#EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-name="US: ESPN*" tvg-logo="https://logo.m3uassets.com/espn.png" group-title="3-ESPN",US: ESPN*
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/200173758
+#EXTINF:-1 tvg-id="ESPN2.HD.us2" tvg-name="US: ESPN2" tvg-logo="https://logo.m3uassets.com/espn2.png" group-title="3-ESPN",US: ESPN2
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/200163457
+#EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-name="USA  ESPN" tvg-logo="https://logo.m3uassets.com/espn.png" group-title="3-ESPN",USA  ESPN
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/600001399
+#EXTINF:-1 tvg-id="ESPN2.HD.us2" tvg-name="USA  ESPN 2" tvg-logo="https://logo.m3uassets.com/espn2.png" group-title="3-ESPN",USA  ESPN 2
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/600001398
+#EXTINF:-1 tvg-id="" tvg-name="Carib (AMP) WSVN FOX" tvg-logo="" group-title="4-Fox + Fox Sports",Carib (AMP) WSVN FOX
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/135040
+#EXTINF:-1 tvg-id="" tvg-name="US : FOX (WTXF   Philadelphia PA)" tvg-logo="https://logo.m3uassets.com/foxphiladelphia.png" group-title="4-Fox + Fox Sports",US : FOX (WTXF   Philadelphia PA)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/600019107
+#EXTINF:-1 tvg-id="" tvg-name="US FOX 11 (KTTV) Los Angeles (A)" tvg-logo="https://logo.m3uassets.com/fox1.png" group-title="4-Fox + Fox Sports",US FOX 11 (KTTV) Los Angeles (A)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/103443
+#EXTINF:-1 tvg-id="" tvg-name="US FOX 29 (WTXF) Philadelphia (S)" tvg-logo="https://logo.m3uassets.com/fox29.png" group-title="4-Fox + Fox Sports",US FOX 29 (WTXF) Philadelphia (S)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/30978
+#EXTINF:-1 tvg-id="FOX.East.HD.us2" tvg-name="US FOX 29 (WTXF) Trenton (H)" tvg-logo="https://logo.m3uassets.com/fox29.png" group-title="4-Fox + Fox Sports",US FOX 29 (WTXF) Trenton (H)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/6631
+#EXTINF:-1 tvg-id="FS1.Fox.Sports.1.HD.us2" tvg-name="US FOX Sports 1 (S)" tvg-logo="https://logo.m3uassets.com/foxsports1.png" group-title="4-Fox + Fox Sports",US FOX Sports 1 (S)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/30930
+#EXTINF:-1 tvg-id="FS2.Fox.Sports.2.HD.us2" tvg-name="US FOX Sports 2 (S)" tvg-logo="https://logo.m3uassets.com/foxsports2.png" group-title="4-Fox + Fox Sports",US FOX Sports 2 (S)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/30931
+#EXTINF:-1 tvg-id="" tvg-name="US Philadelphia, PA WTXF FOX 29 (A)" tvg-logo="https://logo.m3uassets.com/fox29philadelphia.png" group-title="4-Fox + Fox Sports",US Philadelphia, PA WTXF FOX 29 (A)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/153973
+#EXTINF:-1 tvg-id="FOX.East.HD.us2" tvg-name="US: FOX 29 Philadelphia (WTXF)" tvg-logo="https://logo.m3uassets.com/fox29philadelphia.png" group-title="4-Fox + Fox Sports",US: FOX 29 Philadelphia (WTXF)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/200168382
+#EXTINF:-1 tvg-id="FS1.Fox.Sports.1.HD.us2" tvg-name="US: Fox Sports 1" tvg-logo="https://logo.m3uassets.com/foxsports1.png" group-title="4-Fox + Fox Sports",US: Fox Sports 1
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/200163462
+#EXTINF:-1 tvg-id="FS2.Fox.Sports.2.HD.us2" tvg-name="US: Fox Sports 2" tvg-logo="https://logo.m3uassets.com/foxsports2.png" group-title="4-Fox + Fox Sports",US: Fox Sports 2
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/200163463
+#EXTINF:-1 tvg-id="" tvg-name="USA  FOX 5 HD" tvg-logo="https://logo.m3uassets.com/fox5.png" group-title="4-Fox + Fox Sports",USA  FOX 5 HD
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/600001372
+#EXTINF:-1 tvg-id="FS1.Fox.Sports.1.HD.us2" tvg-name="USA  FOX SPORTS 1" tvg-logo="https://logo.m3uassets.com/foxsports1.png" group-title="4-Fox + Fox Sports",USA  FOX SPORTS 1
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/600001357
+#EXTINF:-1 tvg-id="FS2.Fox.Sports.2.HD.us2" tvg-name="USA  FOX SPORTS 2" tvg-logo="https://logo.m3uassets.com/foxsports2.png" group-title="4-Fox + Fox Sports",USA  FOX SPORTS 2
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/600001355
+#EXTINF:-1 tvg-id="" tvg-name="USA REG: FOX (WTXF)" tvg-logo="" group-title="4-Fox + Fox Sports",USA REG: FOX (WTXF)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/600003462
+#EXTINF:-1 tvg-id="" tvg-name="USA: WTXF (FOX)" tvg-logo="" group-title="4-Fox + Fox Sports",USA: WTXF (FOX)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/600006089
+#EXTINF:-1 tvg-id="" tvg-name="US Spectrum SportsNet LA Dodgers (FHD) (A)" tvg-logo="https://logo.m3uassets.com/spectrumsportsnetla.png" group-title="5-MLB",US Spectrum SportsNet LA Dodgers (FHD) (A)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/27485
+#EXTINF:-1 tvg-id="" tvg-name="US Spectrum SportsNet LA Dodgers (HD) (A)" tvg-logo="https://logo.m3uassets.com/spectrumsportsnetla.png" group-title="5-MLB",US Spectrum SportsNet LA Dodgers (HD) (A)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/27486
+#EXTINF:-1 tvg-id="" tvg-name="US: Spectrum SportsNet" tvg-logo="https://logo.m3uassets.com/spectrumsportsnet.png" group-title="5-MLB",US: Spectrum SportsNet
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/500150611
+#EXTINF:-1 tvg-id="Spectrum.SportsNet.LA.Dodgers.HD.us2" tvg-name="US: Spectrum Sportsnet Dodgers" tvg-logo="https://logo.m3uassets.com/spectrumsportsnet.png" group-title="5-MLB",US: Spectrum Sportsnet Dodgers
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/200151409
+#EXTINF:-1 tvg-id="" tvg-name="USA : Spectrum Sportsnet Dodgers" tvg-logo="https://logo.m3uassets.com/spectrumsportsnet.png" group-title="5-MLB",USA : Spectrum Sportsnet Dodgers
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/600010058
+#EXTINF:-1 tvg-id="NBC.East.us2" tvg-name="(US) (PRIME) NBC 10 Philadelphia News" tvg-logo="https://logo.m3uassets.com/nbc10newsphiladelphia.png" group-title="6-NBC + NBC Sports",(US) (PRIME) NBC 10 Philadelphia News
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/700000926
+#EXTINF:-1 tvg-id="NBC.East.us2" tvg-name="(US) (PRIME) NBC 4 Los Angeles News" tvg-logo="https://logo.m3uassets.com/knbc4newslosangeles.png" group-title="6-NBC + NBC Sports",(US) (PRIME) NBC 4 Los Angeles News
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/700000927
+#EXTINF:-1 tvg-id="NBC.East.us2" tvg-name="(US) (PRIME) NBC Sports" tvg-logo="https://logo.m3uassets.com/nbcsports.png" group-title="6-NBC + NBC Sports",(US) (PRIME) NBC Sports
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/700000939
+#EXTINF:-1 tvg-id="NBC.East.us2" tvg-name="(US) (PRIME) WPXI Pittsburgh (NBC)" tvg-logo="https://logo.m3uassets.com/pittsburghpanbcwpxi.png" group-title="6-NBC + NBC Sports",(US) (PRIME) WPXI Pittsburgh (NBC)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/700005478
+#EXTINF:-1 tvg-id="NBC.East.us2" tvg-name="Carib (AMP) NBC" tvg-logo="" group-title="6-NBC + NBC Sports",Carib (AMP) NBC
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/135036
+#EXTINF:-1 tvg-id="CBS.East.us2" tvg-name="CBS: CA BAKERSFIELD KBAK" tvg-logo="https://logo.m3uassets.com/nbcbakersfield.png" group-title="6-NBC + NBC Sports",CBS: CA BAKERSFIELD KBAK
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/400248715
+#EXTINF:-1 tvg-id="NBC.East.us2" tvg-name="NBC: CA LOS ANGELES KNBC" tvg-logo="https://logo.m3uassets.com/nbclosangeles.png" group-title="6-NBC + NBC Sports",NBC: CA LOS ANGELES KNBC
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/400249004
+#EXTINF:-1 tvg-id="NBC.East.us2" tvg-name="NBC: PA PHILADELPHIA WCAU" tvg-logo="https://logo.m3uassets.com/nbc10philadelphiapawcau.png" group-title="6-NBC + NBC Sports",NBC: PA PHILADELPHIA WCAU
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/400248893
+#EXTINF:-1 tvg-id="MSNBC.HD.us2" tvg-name="US (CX) MSNBC" tvg-logo="https://logo.m3uassets.com/msnbc.png" group-title="6-NBC + NBC Sports",US (CX) MSNBC
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/120002
+#EXTINF:-1 tvg-id="CNBC.HD.us2" tvg-name="US CNBC (F)" tvg-logo="https://logo.m3uassets.com/cnbc.png" group-title="6-NBC + NBC Sports",US CNBC (F)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/77270
+#EXTINF:-1 tvg-id="NBC.East.us2" tvg-name="US NBC (KNBC) Los Angeles, CA (D)" tvg-logo="https://logo.m3uassets.com/nbclosangeles.png" group-title="6-NBC + NBC Sports",US NBC (KNBC) Los Angeles, CA (D)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/115710
+#EXTINF:-1 tvg-id="NBC.East.us2" tvg-name="US NBC (WCAU) Bala Cynwyd, PA (D)" tvg-logo="https://logo.m3uassets.com/nbc.png" group-title="6-NBC + NBC Sports",US NBC (WCAU) Bala Cynwyd, PA (D)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/115642
+#EXTINF:-1 tvg-id="NBC.East.us2" tvg-name="US NBC (WCAU) Los Angeles, CA (D)" tvg-logo="https://logo.m3uassets.com/nbclosangeles.png" group-title="6-NBC + NBC Sports",US NBC (WCAU) Los Angeles, CA (D)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/115643
+#EXTINF:-1 tvg-id="NBC.East.us2" tvg-name="US NBC 10 (WCAU) Philadelphia (A)" tvg-logo="https://logo.m3uassets.com/nbc1.png" group-title="6-NBC + NBC Sports",US NBC 10 (WCAU) Philadelphia (A)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/131519
+#EXTINF:-1 tvg-id="NBC.East.us2" tvg-name="US NBC 10 (WCAU) Trenton (H)" tvg-logo="https://logo.m3uassets.com/nbc1.png" group-title="6-NBC + NBC Sports",US NBC 10 (WCAU) Trenton (H)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/6715
+#EXTINF:-1 tvg-id="NBC.East.us2" tvg-name="US NBC 4 (KNBC) Los Angeles (A)" tvg-logo="https://logo.m3uassets.com/nbclosangeles.png" group-title="6-NBC + NBC Sports",US NBC 4 (KNBC) Los Angeles (A)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/6697
+#EXTINF:-1 tvg-id="NBC.East.us2" tvg-name="US NBC 4 (KNBC) Los Angeles (H)" tvg-logo="https://logo.m3uassets.com/nbc4.png" group-title="6-NBC + NBC Sports",US NBC 4 (KNBC) Los Angeles (H)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/139768
+#EXTINF:-1 tvg-id="NBC.East.us2" tvg-name="US NBC 4 (KNBC) Los Angeles (S)" tvg-logo="https://logo.m3uassets.com/nbc4.png" group-title="6-NBC + NBC Sports",US NBC 4 (KNBC) Los Angeles (S)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/30974
+#EXTINF:-1 tvg-id="NBC.East.us2" tvg-name="US Philadelphia, PA WCAU NBC 10 (A)" tvg-logo="https://logo.m3uassets.com/nbc10philadelphiapawcau.png" group-title="6-NBC + NBC Sports",US Philadelphia, PA WCAU NBC 10 (A)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/153969
+#EXTINF:-1 tvg-id="NBC.East.us2" tvg-name="US: NBC (KNBC   Los Angeles CA)" tvg-logo="https://logo.m3uassets.com/nbclosangelescaknbc.png" group-title="6-NBC + NBC Sports",US: NBC (KNBC   Los Angeles CA)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/600019170
+#EXTINF:-1 tvg-id="NBC.East.us2" tvg-name="US: NBC (WCAU   Philadelphia PA)" tvg-logo="https://logo.m3uassets.com/nbcphiladelphia.png" group-title="6-NBC + NBC Sports",US: NBC (WCAU   Philadelphia PA)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/600019240
+#EXTINF:-1 tvg-id="NBC.East.us2" tvg-name="US: NBC 10 Philadelphia (WCAU)" tvg-logo="https://logo.m3uassets.com/nbc10philadelphia.png" group-title="6-NBC + NBC Sports",US: NBC 10 Philadelphia (WCAU)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/200168344
+#EXTINF:-1 tvg-id="NBC.East.us2" tvg-name="US: NBC 4 Los Angeles (KNBC)" tvg-logo="https://logo.m3uassets.com/nbclosangeles.png" group-title="6-NBC + NBC Sports",US: NBC 4 Los Angeles (KNBC)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/200168341
+#EXTINF:-1 tvg-id="NBC.East.us2" tvg-name="US: NBC Los Angeles California KNBC TV" tvg-logo="https://logo.m3uassets.com/nbclosangelescaknbc.png" group-title="6-NBC + NBC Sports",US: NBC Los Angeles California KNBC TV
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/500008482
+#EXTINF:-1 tvg-id="NBC.East.us2" tvg-name="US: NBC Philadelphia Pennsylvania WCAU TV" tvg-logo="" group-title="6-NBC + NBC Sports",US: NBC Philadelphia Pennsylvania WCAU TV
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/500013185
+#EXTINF:-1 tvg-id="NBC.Sports.Philadelphia.HD.us2" tvg-name="US: NBC Sports Philadelphia" tvg-logo="https://logo.m3uassets.com/nbcsportsphiladelphia.png" group-title="6-NBC + NBC Sports",US: NBC Sports Philadelphia
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/500035472
+#EXTINF:-1 tvg-id="NBC.Sports.Philadelphia.HD.us2" tvg-name="US: NBC Sports Philadelphia" tvg-logo="https://logo.m3uassets.com/nbcsportsphiladelphia.png" group-title="6-NBC + NBC Sports",US: NBC Sports Philadelphia
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/500035472
+#EXTINF:-1 tvg-id="NBC.Sports.Philadelphia.Plus.us2" tvg-name="US: NBC Sports Philadelphia Plus" tvg-logo="https://logo.m3uassets.com/nbcsportsphiladelphiaplus.png" group-title="6-NBC + NBC Sports",US: NBC Sports Philadelphia Plus
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/500281668
+#EXTINF:-1 tvg-id="NBC.Sports.Philadelphia.Plus.us2" tvg-name="US: NBC Sports Philadelphia+" tvg-logo="https://logo.m3uassets.com/nbcsportsphiladelphia.png" group-title="6-NBC + NBC Sports",US: NBC Sports Philadelphia+
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/200169755
+#EXTINF:-1 tvg-id="NBC.Sports.Philadelphia.HD.us2" tvg-name="USA  NBC Sports Philadelphia HD" tvg-logo="https://logo.m3uassets.com/nbcsportsphiladelphia.png" group-title="6-NBC + NBC Sports",USA  NBC Sports Philadelphia HD
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/600001242
+#EXTINF:-1 tvg-id="NBC.East.us2" tvg-name="USA REG: NBC (KNBC)" tvg-logo="https://logo.m3uassets.com/nbc.png" group-title="6-NBC + NBC Sports",USA REG: NBC (KNBC)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/600003468
+#EXTINF:-1 tvg-id="NBC.East.us2" tvg-name="USA REG: NBC (WCAU)" tvg-logo="" group-title="6-NBC + NBC Sports",USA REG: NBC (WCAU)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/600003480
+#EXTINF:-1 tvg-id="TNT.HD.us2" tvg-name="Carib (AMP) TNT" tvg-logo="" group-title="7-TBS",Carib (AMP) TNT
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/135106
+#EXTINF:-1 tvg-id="TBS.HD.us2" tvg-name="US (CX) TBS (East)" tvg-logo="" group-title="7-TBS",US (CX) TBS (East)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/120137
+#EXTINF:-1 tvg-id="TBS.HD.us2" tvg-name="US (CX) TBS (West)" tvg-logo="" group-title="7-TBS",US (CX) TBS (West)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/120135
+#EXTINF:-1 tvg-id="TBS.HD.us2" tvg-name="US TBS (East) (A)" tvg-logo="https://logo.m3uassets.com/tbs.png" group-title="7-TBS",US TBS (East) (A)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/36221
+#EXTINF:-1 tvg-id="TBS.HD.us2" tvg-name="US TBS (East) (D)" tvg-logo="https://logo.m3uassets.com/tbs.png" group-title="7-TBS",US TBS (East) (D)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/144795
+#EXTINF:-1 tvg-id="TBS.HD.us2" tvg-name="US TBS (East) (H)" tvg-logo="https://logo.m3uassets.com/tbs.png" group-title="7-TBS",US TBS (East) (H)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/22731
+#EXTINF:-1 tvg-id="TBS.HD.us2" tvg-name="US TBS (East) (S)" tvg-logo="https://logo.m3uassets.com/tbs.png" group-title="7-TBS",US TBS (East) (S)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/30893
+#EXTINF:-1 tvg-id="TBS.HD.us2" tvg-name="US TBS (West) (A)" tvg-logo="https://logo.m3uassets.com/tbs.png" group-title="7-TBS",US TBS (West) (A)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/146920
+#EXTINF:-1 tvg-id="TBS.HD.us2" tvg-name="US TBS (West) (D)" tvg-logo="https://logo.m3uassets.com/tbs.png" group-title="7-TBS",US TBS (West) (D)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/144796
+#EXTINF:-1 tvg-id="TBS.HD.us2" tvg-name="US TBS (West) (H)" tvg-logo="https://logo.m3uassets.com/tbs.png" group-title="7-TBS",US TBS (West) (H)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/22732
+#EXTINF:-1 tvg-id="TNT.HD.us2" tvg-name="US TNT (East) (A)" tvg-logo="https://logo.m3uassets.com/tnt.png" group-title="7-TBS",US TNT (East) (A)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/14986
+#EXTINF:-1 tvg-id="TNT.HD.us2" tvg-name="US TNT (East) (D)" tvg-logo="https://logo.m3uassets.com/tnt.png" group-title="7-TBS",US TNT (East) (D)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/144793
+#EXTINF:-1 tvg-id="TNT.HD.us2" tvg-name="US TNT (East) (D)" tvg-logo="https://logo.m3uassets.com/tnt.png" group-title="7-TBS",US TNT (East) (D)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/144793
+#EXTINF:-1 tvg-id="TNT.HD.us2" tvg-name="US TNT (East) (H)" tvg-logo="https://logo.m3uassets.com/tnt.png" group-title="7-TBS",US TNT (East) (H)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/22735
+#EXTINF:-1 tvg-id="TNT.HD.us2" tvg-name="US TNT (East) (S)" tvg-logo="https://logo.m3uassets.com/tnt.png" group-title="7-TBS",US TNT (East) (S)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/30894
+#EXTINF:-1 tvg-id="TNT.HD.us2" tvg-name="US TNT (West) (H)" tvg-logo="https://logo.m3uassets.com/tnt.png" group-title="7-TBS",US TNT (West) (H)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/22736
+#EXTINF:-1 tvg-id="TBS.HD.us2" tvg-name="US: TBS" tvg-logo="https://logo.m3uassets.com/tbs.png" group-title="7-TBS",US: TBS
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/500295674
+#EXTINF:-1 tvg-id="TBS.HD.us2" tvg-name="US: TBS" tvg-logo="https://logo.m3uassets.com/tbs.png" group-title="7-TBS",US: TBS
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/500295674
+#EXTINF:-1 tvg-id="TBS.HD.us2" tvg-name="US: TBS EAST FHD" tvg-logo="https://logo.m3uassets.com/tbs.png" group-title="7-TBS",US: TBS EAST FHD
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/400124815
+#EXTINF:-1 tvg-id="TBS.HD.us2" tvg-name="US: TBS WEST FHD" tvg-logo="https://logo.m3uassets.com/tbswest.png" group-title="7-TBS",US: TBS WEST FHD
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/400124816
+#EXTINF:-1 tvg-id="TBS.HD.us2" tvg-name="USA  TBS" tvg-logo="https://logo.m3uassets.com/tbs.png" group-title="7-TBS",USA  TBS
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/600001152
+#EXTINF:-1 tvg-id="TBS.HD.us2" tvg-name="USA  TBS" tvg-logo="https://logo.m3uassets.com/tbs.png" group-title="7-TBS",USA  TBS
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/600001152
+#EXTINF:-1 tvg-id="TBS.HD.us2" tvg-name="USA: TBS" tvg-logo="https://logo.m3uassets.com/tbs.png" group-title="7-TBS",USA: TBS
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/600006087
+#EXTINF:-1 tvg-id="CBS.East.us2" tvg-name="Carib (AMP) CBS" tvg-logo="" group-title="8-CBS + CBS Sports",Carib (AMP) CBS
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/135013
+#EXTINF:-1 tvg-id="CBS.East.us2" tvg-name="CBS: CA FRESNO KGPE" tvg-logo="https://logo.m3uassets.com/cbsfresnokgpe.png" group-title="8-CBS + CBS Sports",CBS: CA FRESNO KGPE
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/400248714
+#EXTINF:-1 tvg-id="CBS.East.us2" tvg-name="CBS: CA LOS ANGELES KCAL 9" tvg-logo="https://logo.m3uassets.com/cbslosangeles.png" group-title="8-CBS + CBS Sports",CBS: CA LOS ANGELES KCAL 9
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/400248713
+#EXTINF:-1 tvg-id="CBS.East.us2" tvg-name="CBS: CA MONTEREY KION" tvg-logo="https://logo.m3uassets.com/cbs46montereycakion.png" group-title="8-CBS + CBS Sports",CBS: CA MONTEREY KION
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/400248712
+#EXTINF:-1 tvg-id="CBS.East.us2" tvg-name="CBS: CA SAN DIEGO KFMB" tvg-logo="https://logo.m3uassets.com/cbssandiego.png" group-title="8-CBS + CBS Sports",CBS: CA SAN DIEGO KFMB
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/400248711
+#EXTINF:-1 tvg-id="CBS.East.us2" tvg-name="CBS: CA SAN FRANCISCO KPIX" tvg-logo="https://logo.m3uassets.com/cbs5sanfranciscocakpix.png" group-title="8-CBS + CBS Sports",CBS: CA SAN FRANCISCO KPIX
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/400248710
+#EXTINF:-1 tvg-id="CBS.East.us2" tvg-name="CBS: CA SANTA MARIA KCOY" tvg-logo="https://logo.m3uassets.com/santamariacacbskcoy.png" group-title="8-CBS + CBS Sports",CBS: CA SANTA MARIA KCOY
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/400248709
+#EXTINF:-1 tvg-id="CBS.East.us2" tvg-name="CBS: CA STOCKTON KOVR" tvg-logo="" group-title="8-CBS + CBS Sports",CBS: CA STOCKTON KOVR
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/400248708
+#EXTINF:-1 tvg-id="CBS.East.us2" tvg-name="CBS: LOS ANGELES CA KCBS" tvg-logo="https://logo.m3uassets.com/cbs2kcbslosangeles.png" group-title="8-CBS + CBS Sports",CBS: LOS ANGELES CA KCBS
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/400248723
+#EXTINF:-1 tvg-id="CBS.East.us2" tvg-name="CBS: PA ALTOONA WTAJ" tvg-logo="" group-title="8-CBS + CBS Sports",CBS: PA ALTOONA WTAJ
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/400248643
+#EXTINF:-1 tvg-id="CBS.East.us2" tvg-name="CBS: PA PITTSBURGH KDKA" tvg-logo="https://logo.m3uassets.com/cbspittsburgh.png" group-title="8-CBS + CBS Sports",CBS: PA PITTSBURGH KDKA
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/400248642
+#EXTINF:-1 tvg-id="CBS.East.us2" tvg-name="CBS: PA WILKES BARRE WYOU" tvg-logo="" group-title="8-CBS + CBS Sports",CBS: PA WILKES BARRE WYOU
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/400248641
+#EXTINF:-1 tvg-id="CBS.East.us2" tvg-name="US CBS 13 (KOVR) Sacramento (H)" tvg-logo="https://logo.m3uassets.com/cbs19.png" group-title="8-CBS + CBS Sports",US CBS 13 (KOVR) Sacramento (H)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/6504
+#EXTINF:-1 tvg-id="CBS.East.us2" tvg-name="US CBS 2 (KCBS) Los angeles (H)" tvg-logo="https://logo.m3uassets.com/cbs.png" group-title="8-CBS + CBS Sports",US CBS 2 (KCBS) Los angeles (H)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/6497
+#EXTINF:-1 tvg-id="CBS.East.us2" tvg-name="US CBS 2 (WCBS) New York (A)" tvg-logo="https://logo.m3uassets.com/cbs.png" group-title="8-CBS + CBS Sports",US CBS 2 (WCBS) New York (A)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/103444
+#EXTINF:-1 tvg-id="CBS.East.us2" tvg-name="US CBS 29 (KBAK) Bakersfield (F)" tvg-logo="" group-title="8-CBS + CBS Sports",US CBS 29 (KBAK) Bakersfield (F)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/77331
+#EXTINF:-1 tvg-id="CBS.East.us2" tvg-name="US CBS 29 (KBAK) Bakersfield (H)" tvg-logo="" group-title="8-CBS + CBS Sports",US CBS 29 (KBAK) Bakersfield (H)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/6438
+#EXTINF:-1 tvg-id="CBS.East.us2" tvg-name="US CBS 8 (KFMB) San Diego (H)" tvg-logo="https://logo.m3uassets.com/cbs.png" group-title="8-CBS + CBS Sports",US CBS 8 (KFMB) San Diego (H)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/6483
+#EXTINF:-1 tvg-id="CBS.East.us2" tvg-name="US CBS 9 (KCAL) Los Angeles (H)" tvg-logo="https://logo.m3uassets.com/cbs.png" group-title="8-CBS + CBS Sports",US CBS 9 (KCAL) Los Angeles (H)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/6498
+#EXTINF:-1 tvg-id="CBS.East.us2" tvg-name="US: CBS 2 Los Angeles (KCBS)" tvg-logo="https://logo.m3uassets.com/cbs2losangeles.png" group-title="8-CBS + CBS Sports",US: CBS 2 Los Angeles (KCBS)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/200168433
+#EXTINF:-1 tvg-id="CBS.East.us2" tvg-name="US: CBS 8 San Diego (KFMB)" tvg-logo="https://logo.m3uassets.com/sandiegocbs8.png" group-title="8-CBS + CBS Sports",US: CBS 8 San Diego (KFMB)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/200168460
+#EXTINF:-1 tvg-id="ActionMAX.HD.us2" tvg-name="US ActionMAX (East)  (FHD) (A)" tvg-logo="https://logo.m3uassets.com/actionmax.png" group-title="9-US Movies",US ActionMAX (East)  (FHD) (A)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/18820
+#EXTINF:-1 tvg-id="ActionMAX.HD.us2" tvg-name="US ActionMAX (East) (H)" tvg-logo="https://logo.m3uassets.com/actionmax.png" group-title="9-US Movies",US ActionMAX (East) (H)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/22574
+#EXTINF:-1 tvg-id="Cinemax.HD.us2" tvg-name="US CineMAX (East) (H)" tvg-logo="https://logo.m3uassets.com/cinemax.png" group-title="9-US Movies",US CineMAX (East) (H)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/22576
+#EXTINF:-1 tvg-id="Cinemax.HD.us2" tvg-name="US CineMAX (West) (H)" tvg-logo="https://logo.m3uassets.com/cinemax.png" group-title="9-US Movies",US CineMAX (West) (H)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/22577
+#EXTINF:-1 tvg-id="Cinemax.HD.us2" tvg-name="US Cinemax East (A)" tvg-logo="https://logo.m3uassets.com/cinemax.png" group-title="9-US Movies",US Cinemax East (A)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/5860
+#EXTINF:-1 tvg-id="HBO.East.us2" tvg-name="US HBO (East) (A)" tvg-logo="https://logo.m3uassets.com/hbo.png" group-title="9-US Movies",US HBO (East) (A)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/5871
+#EXTINF:-1 tvg-id="HBO.East.us2" tvg-name="US HBO (East) (H)" tvg-logo="https://logo.m3uassets.com/hbo.png" group-title="9-US Movies",US HBO (East) (H)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/22585
+#EXTINF:-1 tvg-id="HBO.West.us2" tvg-name="US HBO (West) (H)" tvg-logo="https://logo.m3uassets.com/hbo.png" group-title="9-US Movies",US HBO (West) (H)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/22586
+#EXTINF:-1 tvg-id="HBO2.HD.us2" tvg-name="US HBO 2 (A)" tvg-logo="https://logo.m3uassets.com/hbo2.png" group-title="9-US Movies",US HBO 2 (A)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/5869
+#EXTINF:-1 tvg-id="HBO2.HD.us2" tvg-name="US HBO 2 (East) (H)" tvg-logo="https://logo.m3uassets.com/hbo2.png" group-title="9-US Movies",US HBO 2 (East) (H)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/22587
+#EXTINF:-1 tvg-id="HBO.Comedy.HD.us2" tvg-name="US HBO Comedy (East) (H)" tvg-logo="https://logo.m3uassets.com/hbocomedy.png" group-title="9-US Movies",US HBO Comedy (East) (H)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/22589
+#EXTINF:-1 tvg-id="HBO.Comedy.HD.us2" tvg-name="US HBO Comedy (West) (H)" tvg-logo="https://logo.m3uassets.com/hbocomedy.png" group-title="9-US Movies",US HBO Comedy (West) (H)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/22590
+#EXTINF:-1 tvg-id="HBO.East.us2" tvg-name="US HBO East (A)" tvg-logo="https://logo.m3uassets.com/hbo.png" group-title="9-US Movies",US HBO East (A)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/14451
+#EXTINF:-1 tvg-id="HBO.Signature.HD.us2" tvg-name="US HBO Signature (East) (H)" tvg-logo="https://logo.m3uassets.com/hbosignature.png" group-title="9-US Movies",US HBO Signature (East) (H)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/22593
+#EXTINF:-1 tvg-id="HBO.West.us2" tvg-name="US HBO West (H)" tvg-logo="https://logo.m3uassets.com/hbowest.png" group-title="9-US Movies",US HBO West (H)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/5874
+#EXTINF:-1 tvg-id="HBO.Zone.HD.us2" tvg-name="US HBO Zone (East) (H)" tvg-logo="https://logo.m3uassets.com/hbozone.png" group-title="9-US Movies",US HBO Zone (East) (H)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/22595
+#EXTINF:-1 tvg-id="LMN.HD.us2" tvg-name="US Lifetime Movie Network (LMN) (S)" tvg-logo="https://logo.m3uassets.com/lifetimemovienetwork.png" group-title="9-US Movies",US Lifetime Movie Network (LMN) (S)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/30816
+#EXTINF:-1 tvg-id="MGM+.HD.us2" tvg-name="US MGM+ (East) (A)" tvg-logo="https://logo.m3uassets.com/mgm.png" group-title="9-US Movies",US MGM+ (East) (A)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/5858
+#EXTINF:-1 tvg-id="MGM+.Drive-In.us2" tvg-name="US MGM+ Drive In (S)" tvg-logo="https://logo.m3uassets.com/drive.png" group-title="9-US Movies",US MGM+ Drive In (S)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/10988
+#EXTINF:-1 tvg-id="MGM+.Hits.HD.us2" tvg-name="US MGM+ Hits (A)" tvg-logo="https://logo.m3uassets.com/mgm+hits.png" group-title="9-US Movies",US MGM+ Hits (A)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/8644
+#EXTINF:-1 tvg-id="MGM+.Marquee.HD.us2" tvg-name="US MGM+ Marquee (S)" tvg-logo="https://logo.m3uassets.com/mgm+marquee.png" group-title="9-US Movies",US MGM+ Marquee (S)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/5857
+#EXTINF:-1 tvg-id="MoreMAX.HD.us2" tvg-name="US MoreMAX (East) (H)" tvg-logo="https://logo.m3uassets.com/moremax.png" group-title="9-US Movies",US MoreMAX (East) (H)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/22578
+#EXTINF:-1 tvg-id="Paramount+.with.Showtime.HD.us2" tvg-name="US Showtime (East) (H)" tvg-logo="https://logo.m3uassets.com/showtime.png" group-title="9-US Movies",US Showtime (East) (H)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/22597
+#EXTINF:-1 tvg-id="Paramount+.with.Showtime.HD.us2" tvg-name="US Showtime East (S)" tvg-logo="https://logo.m3uassets.com/showtime.png" group-title="9-US Movies",US Showtime East (S)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/5864
+#EXTINF:-1 tvg-id="Showtime.Next.HD.us2" tvg-name="US Showtime Next (East) (S)" tvg-logo="https://logo.m3uassets.com/showtimenext.png" group-title="9-US Movies",US Showtime Next (East) (S)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/14193
+#EXTINF:-1 tvg-id="Paramount+.with.Showtime.HD.us2" tvg-name="US Showtime West (S)" tvg-logo="https://logo.m3uassets.com/showtimewest.png" group-title="9-US Movies",US Showtime West (S)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/5866
+#EXTINF:-1 tvg-id="Sony.Movie.Channel.HD.us2" tvg-name="US Sony Movies (F)" tvg-logo="https://logo.m3uassets.com/sonymovies.png" group-title="9-US Movies",US Sony Movies (F)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/5850
+#EXTINF:-1 tvg-id="Starz.HD.us2" tvg-name="US Starz (East) (H)" tvg-logo="https://logo.m3uassets.com/starz.png" group-title="9-US Movies",US Starz (East) (H)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/22619
+#EXTINF:-1 tvg-id="Starz.Encore.Westerns.SD.us2" tvg-name="US Starz (West) (S)" tvg-logo="https://logo.m3uassets.com/starz.png" group-title="9-US Movies",US Starz (West) (S)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/5856
+#EXTINF:-1 tvg-id="Starz.Comedy.HD.us2" tvg-name="US Starz Comedy (West) (H)" tvg-logo="https://logo.m3uassets.com/starzcomedy.png" group-title="9-US Movies",US Starz Comedy (West) (H)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/22624
+#EXTINF:-1 tvg-id="Starz.Edge.HD.us2" tvg-name="US Starz Edge (East) (H)" tvg-logo="https://logo.m3uassets.com/starzedge.png" group-title="9-US Movies",US Starz Edge (East) (H)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/22625
+#EXTINF:-1 tvg-id="Starz.Encore.Action.HD.us2" tvg-name="US Starz Encore Action (East) (S)" tvg-logo="https://logo.m3uassets.com/starzencoreaction.png" group-title="9-US Movies",US Starz Encore Action (East) (S)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/14136
+#EXTINF:-1 tvg-id="Starz.Encore.HD.us2" tvg-name="US Starz Encore East (S)" tvg-logo="https://logo.m3uassets.com/starzencore.png" group-title="9-US Movies",US Starz Encore East (S)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/13488
+#EXTINF:-1 tvg-id="Starz.Encore.Westerns.SD.us2" tvg-name="US Starz Encore Westerns (East) (H)" tvg-logo="https://logo.m3uassets.com/starzencorewesterns.png" group-title="9-US Movies",US Starz Encore Westerns (East) (H)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/22639
+#EXTINF:-1 tvg-id="Starz.Encore.Westerns.SD.us2" tvg-name="US Starz Encore Westerns (East) (S)" tvg-logo="https://logo.m3uassets.com/starzencorewesterns.png" group-title="9-US Movies",US Starz Encore Westerns (East) (S)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/14139
+#EXTINF:-1 tvg-id="Starz.Encore.Westerns.SD.us2" tvg-name="US Starz Encore Westerns (West) (H)" tvg-logo="https://logo.m3uassets.com/starzencorewesterns.png" group-title="9-US Movies",US Starz Encore Westerns (West) (H)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/22640
+#EXTINF:-1 tvg-id="AMC.HD.us2" tvg-name="US: AMC" tvg-logo="https://logo.m3uassets.com/amc.png" group-title="9-US Movies",US: AMC
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/500000751
+#EXTINF:-1 tvg-id="Cinemax.HD.us2" tvg-name="US: Cinemax (East)" tvg-logo="https://logo.m3uassets.com/cinemax.png" group-title="9-US Movies",US: Cinemax (East)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/200163546
+#EXTINF:-1 tvg-id="Cinemax.HD.us2" tvg-name="US: Cinemax 5Starmax" tvg-logo="https://logo.m3uassets.com/cinemax5starmax.png" group-title="9-US Movies",US: Cinemax 5Starmax
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/200163548
+#EXTINF:-1 tvg-id="ActionMAX.HD.us2" tvg-name="US: Cinemax Actionmax" tvg-logo="https://logo.m3uassets.com/cinemaxactionmax.png" group-title="9-US Movies",US: Cinemax Actionmax
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/200163549
+#EXTINF:-1 tvg-id="MoreMAX.HD.us2" tvg-name="US: Cinemax Moremax" tvg-logo="https://logo.m3uassets.com/cinemaxmoremax.png" group-title="9-US Movies",US: Cinemax Moremax
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/200163547
+#EXTINF:-1 tvg-id="FX.Movie.Channel.HD.us2" tvg-name="US: FXM" tvg-logo="https://logo.m3uassets.com/fxm.png" group-title="9-US Movies",US: FXM
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/200163497
+#EXTINF:-1 tvg-id="HBO.East.us2" tvg-name="US: HBO" tvg-logo="https://logo.m3uassets.com/hbo.png" group-title="9-US Movies",US: HBO
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/200163558
+#EXTINF:-1 tvg-id="HBO.West.us2" tvg-name="US: HBO (West)" tvg-logo="https://logo.m3uassets.com/hbo.png" group-title="9-US Movies",US: HBO (West)
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/200170287
+#EXTINF:-1 tvg-id="HBO2.HD.us2" tvg-name="US: HBO 2" tvg-logo="https://logo.m3uassets.com/hbo2.png" group-title="9-US Movies",US: HBO 2
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/200163559
+#EXTINF:-1 tvg-id="HBO.Comedy.HD.us2" tvg-name="US: HBO Comedy" tvg-logo="https://logo.m3uassets.com/hbocomedy.png" group-title="9-US Movies",US: HBO Comedy
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/200163560
+#EXTINF:-1 tvg-id="HBO.Signature.HD.us2" tvg-name="US: HBO Signature" tvg-logo="https://logo.m3uassets.com/hbosignature.png" group-title="9-US Movies",US: HBO Signature
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/200163563
+#EXTINF:-1 tvg-id="HBO.Zone.HD.us2" tvg-name="US: HBO Zone" tvg-logo="https://logo.m3uassets.com/hbozone.png" group-title="9-US Movies",US: HBO Zone
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/200163564
+#EXTINF:-1 tvg-id="hdnetmovies.us" tvg-name="US: HDnet Movies" tvg-logo="https://logo.m3uassets.com/hdnetmovies.png" group-title="9-US Movies",US: HDnet Movies
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/200166102
+#EXTINF:-1 tvg-id="LMN.HD.us2" tvg-name="US: Lifetime Movie Network" tvg-logo="https://logo.m3uassets.com/lifetimemovienetwork.png" group-title="9-US Movies",US: Lifetime Movie Network
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/200169483
+#EXTINF:-1 tvg-id="MGM+.HD.us2" tvg-name="US: MGM+" tvg-logo="https://logo.m3uassets.com/mgm.png" group-title="9-US Movies",US: MGM+
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/200163555
+#EXTINF:-1 tvg-id="MGM+.Drive-In.us2" tvg-name="US: MGM+ Drive In" tvg-logo="https://logo.m3uassets.com/drive.png" group-title="9-US Movies",US: MGM+ Drive In
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/200163556
+#EXTINF:-1 tvg-id="MGM+.Hits.HD.us2" tvg-name="US: MGM+ Hits" tvg-logo="https://logo.m3uassets.com/mgm+hits.png" group-title="9-US Movies",US: MGM+ Hits
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/200163557
+#EXTINF:-1 tvg-id="MGM+.Marquee.HD.us2" tvg-name="US: MGM+ Marquee" tvg-logo="https://logo.m3uassets.com/mgm+marquee.png" group-title="9-US Movies",US: MGM+ Marquee
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/200163554
+#EXTINF:-1 tvg-id="screenpixwesterns.us" tvg-name="US: ScreenPix Westerns" tvg-logo="https://logo.m3uassets.com/screenpixwesterns.png" group-title="9-US Movies",US: ScreenPix Westerns
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/200170638
+#EXTINF:-1 tvg-id="Paramount+.with.Showtime.HD.us2" tvg-name="US: Showtime" tvg-logo="https://logo.m3uassets.com/showtime.png" group-title="9-US Movies",US: Showtime
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/200163566
+#EXTINF:-1 tvg-id="Showtime.2.HD.us2" tvg-name="US: Showtime 2" tvg-logo="https://logo.m3uassets.com/showtime2.png" group-title="9-US Movies",US: Showtime 2
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/200163567
+#EXTINF:-1 tvg-id="Showtime.Extreme.HD.us2" tvg-name="US: Showtime Extreme" tvg-logo="https://logo.m3uassets.com/showtimeextreme.png" group-title="9-US Movies",US: Showtime Extreme
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/200163569
+#EXTINF:-1 tvg-id="Paramount+.with.Showtime.HD.us2" tvg-name="US: Showtime Family Zone" tvg-logo="https://logo.m3uassets.com/showtimefamilyzone.png" group-title="9-US Movies",US: Showtime Family Zone
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/200163573
+#EXTINF:-1 tvg-id="Showtime.Next.HD.us2" tvg-name="US: Showtime Next" tvg-logo="https://logo.m3uassets.com/showtimenext.png" group-title="9-US Movies",US: Showtime Next
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/200163571
+#EXTINF:-1 tvg-id="Showtime.Showcase.HD.us2" tvg-name="US: Showtime Showcase" tvg-logo="https://logo.m3uassets.com/showtimeshowcase.png" group-title="9-US Movies",US: Showtime Showcase
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/200163570
+#EXTINF:-1 tvg-id="Paramount+.with.Showtime.HD.us2" tvg-name="US: Showtime Women" tvg-logo="https://logo.m3uassets.com/showtimewomen.png" group-title="9-US Movies",US: Showtime Women
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/200163572
+#EXTINF:-1 tvg-id="BET.HD.us2" tvg-name="US: SHOxBET" tvg-logo="https://logo.m3uassets.com/shoxbet.png" group-title="9-US Movies",US: SHOxBET
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/200163568
+#EXTINF:-1 tvg-id="Starz.HD.us2" tvg-name="US: Starz" tvg-logo="https://logo.m3uassets.com/starz.png" group-title="9-US Movies",US: Starz
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/200163579
+#EXTINF:-1 tvg-id="Starz.Cinema.HD.us2" tvg-name="US: Starz Cinema" tvg-logo="https://logo.m3uassets.com/starzcinema.png" group-title="9-US Movies",US: Starz Cinema
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/200163586
+#EXTINF:-1 tvg-id="Starz.Comedy.HD.us2" tvg-name="US: Starz Comedy" tvg-logo="https://logo.m3uassets.com/starzcomedy.png" group-title="9-US Movies",US: Starz Comedy
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/200163582
+#EXTINF:-1 tvg-id="Starz.Edge.HD.us2" tvg-name="US: Starz Edge" tvg-logo="https://logo.m3uassets.com/starzedge.png" group-title="9-US Movies",US: Starz Edge
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/200163581
+#EXTINF:-1 tvg-id="Starz.Encore.HD.us2" tvg-name="US: Starz Encore" tvg-logo="https://logo.m3uassets.com/starzencore.png" group-title="9-US Movies",US: Starz Encore
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/200163583
+#EXTINF:-1 tvg-id="Starz.Encore.Action.HD.us2" tvg-name="US: Starz Encore Action" tvg-logo="https://logo.m3uassets.com/starzencoreaction.png" group-title="9-US Movies",US: Starz Encore Action
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/200163575
+#EXTINF:-1 tvg-id="Starz.Encore.HD.us2" tvg-name="US: Starz Encore Black" tvg-logo="https://logo.m3uassets.com/starzencoreblack.png" group-title="9-US Movies",US: Starz Encore Black
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/200163576
+#EXTINF:-1 tvg-id="Starz.Encore.HD.us2" tvg-name="US: Starz Encore Classic" tvg-logo="https://logo.m3uassets.com/starzencoreclassic.png" group-title="9-US Movies",US: Starz Encore Classic
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/200163577
+#EXTINF:-1 tvg-id="Starz.Encore.HD.us2" tvg-name="US: Starz Encore Family" tvg-logo="https://logo.m3uassets.com/starzencorefamily.png" group-title="9-US Movies",US: Starz Encore Family
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/200163587
+#EXTINF:-1 tvg-id="Starz.Encore.HD.us2" tvg-name="US: Starz Encore Suspense" tvg-logo="https://logo.m3uassets.com/starzencoresuspense.png" group-title="9-US Movies",US: Starz Encore Suspense
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/200163578
+#EXTINF:-1 tvg-id="Starz.Encore.Westerns.SD.us2" tvg-name="US: Starz Encore Westerns" tvg-logo="https://logo.m3uassets.com/starzencorewesterns.png" group-title="9-US Movies",US: Starz Encore Westerns
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/200163588
+#EXTINF:-1 tvg-id="Starz.HD.us2" tvg-name="US: Starz In Black" tvg-logo="https://logo.m3uassets.com/starzblack.png" group-title="9-US Movies",US: Starz In Black
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/200163585
+#EXTINF:-1 tvg-id="Starz.HD.us2" tvg-name="US: Starz West" tvg-logo="https://logo.m3uassets.com/starzwest.png" group-title="9-US Movies",US: Starz West
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/200163584
+#EXTINF:-1 tvg-id="SundanceTV.HD.us2" tvg-name="US: Sundance TV" tvg-logo="https://logo.m3uassets.com/sundancetv.png" group-title="9-US Movies",US: Sundance TV
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/200163590
+#EXTINF:-1 tvg-id="Syfy.HD.us2" tvg-name="US: SYFY" tvg-logo="https://logo.m3uassets.com/syfy.png" group-title="9-US Movies",US: SYFY
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/500002359
+#EXTINF:-1 tvg-id="Turner.Classic.Movies.HD.us2" tvg-name="US: Turner Classic Movies" tvg-logo="https://logo.m3uassets.com/turnerclassicmovies.png" group-title="9-US Movies",US: Turner Classic Movies
+https://thunderbolt-40gbps.com/live/pi3UnSAj/g4QuRtPh/200163504
