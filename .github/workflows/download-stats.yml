@@ -1,0 +1,47 @@
+name: Download stats backup
+
+# Once a day, near the end of the day in Los Angeles (07:43 UTC = 11:43 pm PST / 12:43 am PDT),
+# record the release download counts of kitbash, works-with-alexa, kohler-anthem-plus and
+# Lockly-GATTspeed in downloads.json on the "stats" branch. Backup for the Release Downloads widget.
+on:
+  schedule:
+    - cron: "43 7 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: download-stats
+  cancel-in-progress: false
+
+jobs:
+  backup:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the script
+        uses: actions/checkout@v4
+        with:
+          path: main
+          sparse-checkout: .github/scripts
+
+      - name: Check out the stats branch
+        uses: actions/checkout@v4
+        with:
+          ref: stats
+          path: stats
+
+      - name: Record today's counts
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 main/.github/scripts/download_stats.py stats/downloads.json
+
+      - name: Commit
+        working-directory: stats
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add downloads.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Download stats $(date -u +%Y-%m-%d)"
+          git push
